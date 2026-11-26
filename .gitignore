@@ -4,7 +4,7 @@ kirby/
 site/plugins/
 
 # Environment files
-.env
+# .env: committato cifrato con git-crypt (vedi .gitattributes)
 .env.local
 
 # Kirby runtime caches and media
