@@ -203,12 +203,6 @@
         <span>Email:</span>
         <a href="mailto:<?= esc($site->email()) ?>"><?= $site->email() ?></a>
       </div>
-      <?php if ($site->pec()->isNotEmpty()): ?>
-      <div class="maintenance__contact">
-        <span>PEC:</span>
-        <a href="mailto:<?= esc($site->pec()) ?>"><?= $site->pec() ?></a>
-      </div>
-      <?php endif ?>
       <div class="maintenance__contact">
         <span>Studio:</span>
         <span><?= $site->address() ?>, <?= $site->city() ?></span>
